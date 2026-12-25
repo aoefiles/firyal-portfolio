@@ -23,6 +23,6 @@ export const certificatesData = [
     issuer: "Huawei ICT Academy", 
     year: "2026", 
     icon: "ph ph-certificate",
-    image: "/images/cert-data-analytics.jpg" 
+    image: "/images/cert-info-repre.png" 
   }
 ];

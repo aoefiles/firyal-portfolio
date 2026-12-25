@@ -37,10 +37,16 @@
 /*  =========================================
        Tech Stack Pill Colors (Dark Mode)
     ========================================= */
-    --pill-highlight: rgba(255, 255, 255, 0.7);
-    --pill-border: rgba(255, 255, 255, 0.3);
-    --pill-drop-shadow: rgba(0, 0, 0, 0.6);
-    --pill-text-highlight: rgba(255, 255, 255, 0.3); 
+    --pill-highlight: rgba(255, 255, 255, 0.85);
+    --pill-border: rgba(255, 255, 255, 0.35);
+    --pill-drop-shadow: rgba(0, 0, 0, 0.65);
+    --pill-text-highlight: rgba(255, 255, 255, 0.45);
+
+    --pill-purple-bg: #eaddff; --pill-purple-text: #38008a; --pill-purple-inner: rgba(56, 0, 138, 0.42);
+    --pill-blue-bg:   #d3e3fd; --pill-blue-text:   #003385; --pill-blue-inner:   rgba(0, 51, 133, 0.42);
+    --pill-green-bg:  #c4eed0; --pill-green-text:  #003e15; --pill-green-inner:  rgba(0, 62, 21, 0.42);
+    --pill-yellow-bg: #fde293; --pill-yellow-text: #5c3a00; --pill-yellow-inner: rgba(92, 58, 0, 0.42);
+    --pill-pink-bg:   #f9d2e4; --pill-pink-text:   #7d003f; --pill-pink-inner:   rgba(125, 0, 63, 0.42);
 
     /* Palet Warna */
     --pill-base-bg: #eaddff;     --pill-base-text: #38008a;   --pill-base-inner: rgba(56, 0, 138, 0.35);
@@ -53,6 +59,24 @@
     --radius-lg: 16px;
     --radius-pill: 99px;
     --easing: cubic-bezier(0.25, 1, 0.5, 1);
+
+    .pill {
+    --pill-inner-shadow: rgba(0, 0, 0, 0.25);
+    box-shadow:
+        inset 0 3px 5px var(--pill-highlight),
+        inset 0 -4px 7px var(--pill-inner-shadow),
+        0 6px 14px var(--pill-drop-shadow),
+        0 1px 2px rgba(255, 255, 255, 0.12);
+}
+
+.pill:hover {
+    transform: scale(1.08) rotate(-2deg) translateY(-2px);
+    box-shadow:
+        inset 0 4px 7px var(--pill-highlight),
+        inset 0 -5px 8px var(--pill-inner-shadow),
+        0 10px 20px var(--pill-drop-shadow);
+    z-index: 10;
+}
 }
 
 
@@ -112,11 +136,11 @@ body.light-mode {
     --pill-drop-shadow: rgba(0, 0, 0, 0.1);
     --pill-text-highlight: rgba(255, 255, 255, 0.8); 
 
-    --pill-base-bg: #eaddff;     --pill-base-text: #38008a;   --pill-base-inner: rgba(56, 0, 138, 0.25);
-    --pill-python-bg: #d3e3fd;   --pill-python-text: #003385; --pill-python-inner: rgba(0, 51, 133, 0.25);
-    --pill-ionic-bg: #c4eed0;    --pill-ionic-text: #003e15;  --pill-ionic-inner: rgba(0, 62, 21, 0.25);
-    --pill-mysql-bg: #fde293;    --pill-mysql-text: #5c3a00;  --pill-mysql-inner: rgba(92, 58, 0, 0.25);
-    --pill-ubuntu-bg: #f9d2e4;   --pill-ubuntu-text: #7d003f; --pill-ubuntu-inner: rgba(125, 0, 63, 0.25);
+--pill-purple-bg: #eaddff; --pill-purple-text: #38008a; --pill-purple-inner: rgba(56, 0, 138, 0.35);
+--pill-blue-bg:   #d3e3fd; --pill-blue-text:   #003385; --pill-blue-inner:   rgba(0, 51, 133, 0.35);
+--pill-green-bg:  #c4eed0; --pill-green-text:  #003e15; --pill-green-inner:  rgba(0, 62, 21, 0.35);
+--pill-yellow-bg: #fde293; --pill-yellow-text: #5c3a00; --pill-yellow-inner: rgba(92, 58, 0, 0.35);
+--pill-pink-bg:   #f9d2e4; --pill-pink-text:   #7d003f; --pill-pink-inner:   rgba(125, 0, 63, 0.35);
 }
 
 /* =========================================
@@ -396,7 +420,8 @@ body.light-mode .theme-toggle-btn:hover { color: #000000; background: rgba(0,0,0
 
 /* Hero Section */
 .hero-card { grid-column: 1 / -1; display: flex; justify-content: space-between; align-items: center; }
-.hero-info h1 { font-size: 3.2rem; font-weight: 600; letter-spacing: -1.5px; margin-bottom: 0.5rem; background: var(--text-gradient); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+/* Bagian 6: Hero Section */
+.hero-info h1 {font-size: 3.2rem;font-weight: 600;letter-spacing: -1.5px;margin-bottom: 0.5rem;background: var(--text-gradient);-webkit-background-clip: text;background-clip: text;-webkit-text-fill-color: transparent;color: transparent;}
 .pixel-text { font-family:'Pixelify Sans', 'Consolas', monospace; font-weight: 600; letter-spacing: -1px; }
 .hero-info p { color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 2rem; }
 .hero-actions { display: flex; align-items: center; gap: 1.5rem; }
@@ -481,11 +506,11 @@ body.light-mode .theme-toggle-btn:hover { color: #000000; background: rgba(0,0,0
 }
 
 /* Mapping Variabel Warna ke Masing-Masing Pill */
-.pill-base   { background-color: var(--pill-base-bg); color: var(--pill-base-text); --pill-inner-shadow: var(--pill-base-inner); } 
-.pill-python { background-color: var(--pill-python-bg); color: var(--pill-python-text); --pill-inner-shadow: var(--pill-python-inner); } 
-.pill-ionic  { background-color: var(--pill-ionic-bg); color: var(--pill-ionic-text); --pill-inner-shadow: var(--pill-ionic-inner); } 
-.pill-mysql  { background-color: var(--pill-mysql-bg); color: var(--pill-mysql-text); --pill-inner-shadow: var(--pill-mysql-inner); } 
-.pill-ubuntu { background-color: var(--pill-ubuntu-bg); color: var(--pill-ubuntu-text); --pill-inner-shadow: var(--pill-ubuntu-inner); }
+.pill-purple { background-color: var(--pill-purple-bg); color: var(--pill-purple-text); --pill-inner-shadow: var(--pill-purple-inner); }
+.pill-blue   { background-color: var(--pill-blue-bg);   color: var(--pill-blue-text);   --pill-inner-shadow: var(--pill-blue-inner); }
+.pill-green  { background-color: var(--pill-green-bg);  color: var(--pill-green-text);  --pill-inner-shadow: var(--pill-green-inner); }
+.pill-yellow { background-color: var(--pill-yellow-bg); color: var(--pill-yellow-text); --pill-inner-shadow: var(--pill-yellow-inner); }
+.pill-pink   { background-color: var(--pill-pink-bg);   color: var(--pill-pink-text);   --pill-inner-shadow: var(--pill-pink-inner); }
 
 
 /* =========================================
@@ -502,15 +527,46 @@ body.light-mode .theme-toggle-btn:hover { color: #000000; background: rgba(0,0,0
 /* =========================================
    9. FEATURED PROJECTS SECTION (HOME)
 ========================================= */
-/* Cascading Slider */
+/* Cascading Slider - Glass Style */
 .works-card { display: flex; flex-direction: column; padding: 2.5rem; overflow: hidden; }
 .floating-works-container { position: relative; flex-grow: 1; min-height: 220px; display: flex; justify-content: center; align-items: center; perspective: 1000px; }
-.mockup-card { position: absolute; width: 170px; height: 115px; background-color: #ffffff; border-radius: 8px; border: 1px solid rgba(0,0,0,0.05); background-size: cover; background-position: top center; }
-.mockup-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 16px; background-image: radial-gradient(circle at 10px 8px, #ff5f56 2px, transparent 2.5px), radial-gradient(circle at 18px 8px, #ffbd2e 2px, transparent 2.5px), radial-gradient(circle at 26px 8px, #27c93f 2px, transparent 2.5px), linear-gradient(to bottom, rgba(245, 245, 247, 0.95) 16px, transparent 16px); border-top-left-radius: 8px; border-top-right-radius: 8px; z-index: 1; }
 
-/* .card-1 { background-image: url('/images/project.jpg'); animation: cascade1 12s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
-.card-2 { background-image: url('/images/project.jpg'); animation: cascade2 12s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
-.card-3 { background-image: url('/images/project.jpg'); animation: cascade3 12s cubic-bezier(0.4, 0, 0.2, 1) infinite; } */
+.mockup-card {
+    position: absolute;
+    width: 170px;
+    height: 115px;
+    border-radius: 14px;
+    background-color: var(--glass-surface);
+    background-size: cover;
+    background-position: top center;
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    box-shadow:
+        0 12px 28px rgba(0, 0, 0, 0.35),
+        inset 0 1px 1px rgba(255, 255, 255, 0.45);
+    overflow: hidden;
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+}
+
+.mockup-card::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        rgba(255, 255, 255, 0.28) 0%,
+        rgba(255, 255, 255, 0.06) 45%,
+        rgba(255, 255, 255, 0) 75%
+    );
+    pointer-events: none;
+}
+
+body.light-mode .mockup-card {
+    border-color: rgba(255, 255, 255, 0.85);
+    box-shadow:
+        0 14px 28px rgba(0, 0, 0, 0.12),
+        inset 0 1px 2px rgba(255, 255, 255, 0.95);
+}
 
 .card-1 { animation: cascade1 12s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
 .card-2 { animation: cascade2 12s cubic-bezier(0.4, 0, 0.2, 1) infinite; }
@@ -532,7 +588,6 @@ body.light-mode .theme-toggle-btn:hover { color: #000000; background: rgba(0,0,0
 @keyframes showCap3 { 0%, 63% { opacity: 0; transform: translateY(5px); } 66%, 91% { opacity: 1; transform: translateY(0); } 94%, 100% { opacity: 0; transform: translateY(5px); } }
 
 .works-card:hover .mockup-card, .works-card:hover .caption-text { animation-play-state: paused; }
-
 
 
 /* =========================================
@@ -743,13 +798,11 @@ body.light-mode .btn-primary { background: #3251c8; color: #ffffff; }
 
 /* Responsive */
 @media (max-width: 768px) {
-    nav { padding: 1rem; gap: 1rem; justify-content: center; flex-wrap: wrap; }
     .container { grid-template-columns: 1fr; }
     .hero-card { flex-direction: column-reverse; text-align: center; padding: 2rem; }
     .hero-actions { justify-content: center; }
     .hero-info h1 { font-size: 2.5rem; }
     .profile-img { width: 120px; height: 120px; margin-bottom: 1.5rem; }
-    footer { margin-top: 4rem; }
     .bento-container { grid-template-columns: repeat(2, 1fr); }
     .card-form { grid-column: span 2; }
 }
@@ -763,14 +816,15 @@ body.light-mode .btn-primary { background: #3251c8; color: #ffffff; }
 /* =========================================
    12. FOOTER STYLING
 ========================================= */
-footer { 
-    width: 100%; 
-    max-width: 950px; 
-    margin-top: 6rem; 
-    padding: 1.5rem 1.5rem; 
-    text-align: center; 
-    position: relative; 
+footer {
+    width: 100%;
+    max-width: 950px;
+    margin-top: 6rem;
+    padding: 1.5rem 1.5rem;
+    text-align: center;
+    position: relative;
 }
+
 footer::before { 
     content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; 
     background: linear-gradient(90deg, transparent 0%, var(--glass-border) 15%, var(--glass-border) 85%, transparent 100%); 
@@ -779,9 +833,9 @@ footer p {
     font-size: 0.85rem; color: var(--text-secondary); letter-spacing: 0.3px; font-weight: 400; 
 }
 
-/* PERUBAHAN 2: Memberi jarak ekstra di bawah tulisan copyright khusus untuk HP */
 @media (max-width: 768px) {
     footer {
+        margin-top: 4rem;
         padding-bottom: 6rem;
     }
 }

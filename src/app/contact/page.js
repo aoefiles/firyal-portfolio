@@ -13,14 +13,14 @@ export default function ContactPage() {
           <a href="https://github.com/aoefiles" target="_blank" rel="noreferrer" className="card social-card">
             <i className="ph ph-github-logo"></i>
           </a>
+          <a href="https://behance.net/firyalaufa" target="_blank" rel="noreferrer" className="card social-card">
+            <i className="ph ph-behance-logo"></i>
+          </a>
           <a href="https://linkedin.com/in/firyalaufa" target="_blank" rel="noreferrer" className="card social-card">
             <i className="ph ph-linkedin-logo"></i>
           </a>
           <a href="https://instagram.com/firyalaufaf" target="_blank" rel="noreferrer" className="card social-card">
             <i className="ph ph-instagram-logo"></i>
-          </a>
-          <a href="https://medium.com/@firyalaufa23" target="_blank" rel="noreferrer" className="card social-card">
-            <i className="ph ph-medium-logo"></i>
           </a>
 
           {/* Form Card */}

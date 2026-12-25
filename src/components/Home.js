@@ -13,9 +13,10 @@ export default function Home() {
           </h1>
           <p>{heroData.subtitle}</p>
           <div className="hero-actions">
-            <a href={heroData.github} className="social-icon"><i className="ph ph-github-logo"></i></a>
-            <a href={heroData.linkedin} className="social-icon"><i className="ph ph-linkedin-logo"></i></a>
-            <a href={heroData.instagram} className="social-icon"><i className="ph ph-instagram-logo"></i></a>
+            <a href={heroData.github} target="_blank" rel="noopener noreferrer" className="social-icon"><i className="ph ph-github-logo"></i></a>
+            <a href={heroData.behance} target="_blank" rel="noopener noreferrer" className="social-icon"><i className="ph ph-behance-logo"></i></a>
+            <a href={heroData.linkedin} target="_blank" rel="noopener noreferrer" className="social-icon"><i className="ph ph-linkedin-logo"></i></a>
+            <a href={heroData.instagram} target="_blank" rel="noopener noreferrer" className="social-icon"><i className="ph ph-instagram-logo"></i></a>
             <button className="btn-resume">
               <i className="ph ph-download-simple"></i> Resume
             </button>
@@ -66,11 +67,13 @@ export default function Home() {
         {/* 1. MAPPING GAMBAR MELAYANG */}
         <div className="floating-works-container">
           {featuredProjects.map((project) => (
-            <div 
-              key={project.id} 
-              className={`mockup-card ${project.bgClass}`} 
+            <div
+              key={project.id}
+              className={`mockup-card ${project.bgClass}`}
               style={{ backgroundImage: `url(${project.image})` }}
-            ></div>
+            >
+              <div className="glass-sheen" aria-hidden="true"></div>
+            </div>
           ))}
         </div>
 

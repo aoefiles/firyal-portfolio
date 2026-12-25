@@ -4,9 +4,9 @@
 export default function Contact() {
   const socials = [
     { name: "GitHub", url: "https://github.com/aoefiles", icon: "ph ph-github-logo" },
+    { name: "Behance", url: "https://behance.net/firyalaufa", icon: "ph ph-behance-logo" },
     { name: "LinkedIn", url: "https://linkedin.com/in/firyalaufa", icon: "ph ph-linkedin-logo" },
     { name: "Instagram", url: "https://instagram.com/firyalaufaf", icon: "ph ph-instagram-logo" },
-    { name: "Medium", url: "https://medium.com/@firyalaufa23", icon: "ph ph-medium-logo" }
   ];
 
   return (
