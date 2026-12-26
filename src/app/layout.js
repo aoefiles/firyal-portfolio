@@ -2,8 +2,15 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Firyal - Portfolio Home',
+  title: 'Firyal - Portfolio',
   description: 'Development, Data Exploration, & Mobile Apps.',
+  icons: {
+    icon: [
+      { url: '/images/icon-porto.png', type: 'image/png' },
+    ],
+    shortcut: '/images/icon-porto.png',
+    apple: '/images/icon-porto.png',
+  },
 };
 
 export default function RootLayout({ children }) {
