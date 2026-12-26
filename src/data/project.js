@@ -84,11 +84,11 @@ export const projectsData = [
     "/images/GS4.png",
     "/images/GS5.png",
     "/images/GS6.png",
-    "/images/GS7.jpg",
-    "/images/GS8.jpg",
-    "/images/GS9.jpg",
-    "/images/GS10.jpg",
-    "/images/GS11.jpg"
+    "/images/GS7.png",
+    "/images/GS8.png",
+    "/images/GS9.png",
+    "/images/GS10.png",
+    "/images/GS11.png"
   ],
 
   githubLink: "https://github.com/aoefiles/OMS-AyamGeprek",
