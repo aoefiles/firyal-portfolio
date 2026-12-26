@@ -4,8 +4,7 @@ export const aboutData = {
   name: "Firyal Aufa Fahrudin",
   profileImg: "/images/pfp-home.png",
   summary:
-    "I'm passionate about transforming data into experiences that inform, empower, and inspire. I enjoy Data Analytics for discovering hidden patterns, Business Intelligence for turning insights into smarter business decisions, Data Visualization for making information intuitive and insightful, and Web Development for creating seamless full-stack applications where data becomes interactive. By combining these disciplines, I aim to build digital products that are not only functional but also meaningful, accessible, and enjoyable to use.",
-
+  "I turn data and user insights into digital products that people genuinely enjoy using. Data Analytics helps me uncover patterns behind the numbers, while Product Research reveals the reasons behind them. Those findings shape intuitive UI/UX designs, and Web Development brings them to life. My goal is to connect evidence with empathy, building products that are useful, accessible, and meaningful from the first insight to the final click.",
   education: [
     {
       degree: "Bachelor in Informatics",

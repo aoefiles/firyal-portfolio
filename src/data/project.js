@@ -91,7 +91,7 @@ export const projectsData = [
     "/images/GS11.jpg"
   ],
 
-  githubLink: null,
+  githubLink: "https://github.com/aoefiles/OMS-AyamGeprek",
   liveLink: null,
 
   descTitle1: "Project Background",
