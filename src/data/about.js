@@ -14,12 +14,12 @@ export const aboutData = {
     }
   ],
 
-  focusedAreas: [
-    { title: "Data Analytics", icon: "ph ph-chart-bar" },
-    { title: "Machine Learning", icon: "ph ph-brain" },
-    { title: "UI/UX Design", icon: "ph ph-bezier-curve" },
-    { title: "Web Development", icon: "ph ph-layout" }
-  ],
+ focusedAreas: [
+  { title: "Data Analytics", icon: "ph ph-trend-up" },
+  { title: "Product Research", icon: "ph ph-magnifying-glass-plus" },
+  { title: "UI/UX Design", icon: "ph ph-figma-logo" },
+  { title: "Web Development", icon: "ph ph-code" }
+],
 
   techStacks: [
     {
